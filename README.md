@@ -2,6 +2,15 @@
 
 # Intelligent Support Queue System
 
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Purpose** | Real-time customer support ticket routing with dynamic priority and agent specialization. |
+| **Stack** | React, React Native, Express, MongoDB, Socket.IO |
+| **Quick note** | Run backend, admin dashboard and mobile client separately. |
+
+
 Real-time customer support routing with dynamic ticket priorities and agent specialization.
 
 [Admin dashboard](https://intelligent-support-queue-system.netlify.app) · [Developer profile](https://github.com/vitesh9876)
