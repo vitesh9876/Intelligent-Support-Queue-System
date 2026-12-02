@@ -1,3 +1,5 @@
+[![License](https://img.shields.io/badge/License-MIT-2ea44f)](LICENSE)
+
 # Intelligent Support Queue System
 
 Real-time customer support routing with dynamic ticket priorities and agent specialization.
@@ -84,3 +86,7 @@ To generate a standalone Android APK for the customer application:
 
 ---
 **Developed for the Agumentik Internship Task.**
+
+## Licensing
+
+Original project code is available under the [MIT License](LICENSE). Third-party components retain their own licenses.
