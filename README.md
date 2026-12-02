@@ -1,10 +1,12 @@
-# 🚀 Intelligent Support Queue System
+# Intelligent Support Queue System
 
-A real-time, priority-based MERN stack application designed for high-efficiency customer support management. This project features dynamic ticket routing, displacement-based priority boosting, and automated inactivity handling.
+Real-time customer support routing with dynamic ticket priorities and agent specialization.
+
+[Admin dashboard](https://intelligent-support-queue-system.netlify.app) · [Developer profile](https://github.com/vitesh9876)
 
 ---
 
-## 🔗 Live Deployment Links
+## Live Deployment Links
 
 | Component | URL | Status |
 | :--- | :--- | :--- |
@@ -14,7 +16,7 @@ A real-time, priority-based MERN stack application designed for high-efficiency 
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **⚡ Real-Time Updates:** Powered by Socket.io for instantaneous queue status updates across all platforms.
 - **📈 Dynamic Priority Logic:** Tickets gain priority over time (0.5 score/min). 
@@ -24,7 +26,7 @@ A real-time, priority-based MERN stack application designed for high-efficiency 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend:** React, Vite, Tailwind CSS v4
 - **Mobile:** React Native (Expo Bare Workflow)
@@ -33,7 +35,7 @@ A real-time, priority-based MERN stack application designed for high-efficiency 
 
 ---
 
-## 🚀 Getting Started Locally
+## Getting Started Locally
 
 ### 1. Backend
 ```bash
@@ -60,7 +62,7 @@ npx expo start
 
 ---
 
-## 📦 Building the APK
+## Building the APK
 
 To generate a standalone Android APK for the customer application:
 
@@ -74,7 +76,7 @@ To generate a standalone Android APK for the customer application:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 - `backend/`: Express server logic, Socket.io handlers, and Mongoose models.
 - `admin-web/`: React-based dashboard for agents and administrators.
